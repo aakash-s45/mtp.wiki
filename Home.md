@@ -18,7 +18,7 @@ Welcome to the MTP wiki!
 
 
 ### How to download data?
-> Elevation data and landcover data can be easily download using the attached script.
+> Elevation data and landcover data can be easily download using the attached script. Run the script using the Google Earth Engine web editor.
 
 
 ```
