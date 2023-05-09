@@ -1,1 +1,6 @@
-Welcome to the mtp wiki!
+Welcome to the MTP wiki!
+
+## Repositories
+* [MTP Pathfinding Algorithm](https://github.com/aakash-s45/mtp)
+* [Multiplatform App - Flutter Code](https://github.com/aakash-s45/mtp-flutter-app)
+* [Web-App - Hosted on Github Pages](https://github.com/aakash-s45/mtp-web-app)
