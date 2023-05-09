@@ -1,13 +1,14 @@
-Welcome to the MTP wiki!
+The wiki explains how to test and use the algorithm!
 
 ## About the Project
+Finding an optimal hikeable path from source to destination in a topographic map. One may characterise a hikeable route in many ways, e.g. by upper-bounding the gradient at every point along the route while minimising the length of the route. Preference can be given to roads while avoiding water bodies.
 
-## Repositories
+### Repositories
 * [MTP Pathfinding Algorithm](https://github.com/aakash-s45/mtp)
 * [Multiplatform App - Flutter Code](https://github.com/aakash-s45/mtp-flutter-app)
 * [Web-App - Hosted on Github Pages](https://github.com/aakash-s45/mtp-web-app)
 
-
+##
 ### Different type of data and their sources
 * [ESA WorldCover 10m v100 (.tif)](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100)
 * [NASA SRTM Digital Elevation 30m (.tif)](https://developers.google.com/earth-engine/datasets/catalog/USGS_SRTMGL1_003)
@@ -21,8 +22,8 @@ Welcome to the MTP wiki!
 
 For the detailed instructions to download the datasets and then convert them to desired format, Checkout [this](https://github.com/aakash-s45/mtp/wiki/data) page
 
-
-
+### Different functions available
+The three major functions available are astarSearch(), dijkstraTillDes(), dijkstraToRoad().
 
 ### How to deploy Flask API & fetch data?
 ### How to build flutter app?
