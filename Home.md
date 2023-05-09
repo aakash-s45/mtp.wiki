@@ -19,7 +19,7 @@ Welcome to the MTP wiki!
 
 ### How to download data?
 > Elevation data and landcover data can be easily download using the attached script. Run the script using the Google Earth Engine web editor. This script saves the elevation data to your google drive in GeoTIFF raster (.tif) format.
-
+> Note: If it asks for scale, use 30 m/px
 
 ```
 
@@ -49,7 +49,9 @@ Export.image.toDrive({
   maxPixels: 1e12
 });
 ```
-> Note: If it asks for scale, use 30 m/px
+
+> OpenStreetMap road network can be downloaded directly in form of binary file (.pbf) using given links. After downloading the road network, first it is converted to GeoPandas Dataframe and then it is merged to the landcover raster image using Python libraries `Osmium` and `Rasterio`. Code for conversion and merge is available [here](https://github.com/aakash-s45/mtp/blob/main/road_conversion.py)
+
 
 ### How to deploy Flask API & fetch data?
 ### How to build flutter app?
