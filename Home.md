@@ -9,8 +9,8 @@ Welcome to the MTP wiki!
 
 
 ### Different type of data and their sources
-> * [ESA WorldCover 10m v100](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100?authuser=1#description)
-> * hello
+> * [ESA WorldCover 10m v100](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100)
+> * [NASA SRTM Digital Elevation 30m](https://developers.google.com/earth-engine/datasets/catalog/USGS_SRTMGL1_003)
 ### How to download data?
 ### How to deploy Flask API & fetch data?
 ### How to build flutter app?
