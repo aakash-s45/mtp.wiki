@@ -1,0 +1,1 @@
+For the cost function we are using a formula inspired by weighted distance transform formula from this paper. 
