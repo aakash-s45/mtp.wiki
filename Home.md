@@ -19,7 +19,7 @@ Welcome to the MTP wiki!
 
 ### How to download data?
 
-For the detailed instructions to download the datasets and then convert them to desired format, Checkout [download data](https://github.com/aakash-s45/mtp/wiki/Download-Data) page
+For the detailed instructions to download the datasets and then convert them to desired format, Checkout [this](https://github.com/aakash-s45/mtp/wiki/data) page
 
 
 
