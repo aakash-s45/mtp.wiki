@@ -20,12 +20,11 @@ Welcome to the MTP wiki!
 ### How to download data?
 > Elevation data and landcover data can be easily download using the attached script.
 
-```
-The asdf
+
+    The asdf
 adfa
 df
 aside
-```
 
 ### How to deploy Flask API & fetch data?
 ### How to build flutter app?
