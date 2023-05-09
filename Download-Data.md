@@ -1,4 +1,4 @@
-## Elevation data and landcover data can be easily download using the attached script. Run the script using the Google Earth Engine web editor. This script saves the elevation data to your google drive in GeoTIFF raster (.tif) format.
+* Elevation data and landcover data can be easily download using the attached script. Run the script using the Google Earth Engine web editor. This script saves the elevation data to your google drive in GeoTIFF raster (.tif) format.
 > Note: If it asks for scale, use 30 m/px
 
 ```
@@ -30,9 +30,9 @@ Export.image.toDrive({
 });
 ```
 
-## OpenStreetMap road network can be downloaded directly in form of binary file (.pbf) using given links. After downloading the road network, first it is converted to GeoPandas Dataframe and then it is merged to the landcover raster image using Python libraries `Osmium` and `Rasterio`. Code for conversion and merge is available [here](https://github.com/aakash-s45/mtp/blob/main/road_conversion.py)
+* OpenStreetMap road network can be downloaded directly in form of binary file (.pbf) using given links. After downloading the road network, first it is converted to GeoPandas Dataframe and then it is merged to the landcover raster image using Python libraries `Osmium` and `Rasterio`. Code for conversion and merge is available [here](https://github.com/aakash-s45/mtp/blob/main/road_conversion.py)
 
-## To download water dataset, use the code given below:
+* To download water dataset, use the code given below:
 
 ```
 var dataset = ee.FeatureCollection('WWF/HydroSHEDS/v1/FreeFlowingRivers');
@@ -67,7 +67,7 @@ Export.image.toDrive({
 });
 ```
 
-## Topographic Prominence data can be easily downloaded from the given link in .csv format. This file contains the data of the whole world. We have sampled only the peaks which lies in our elevation and landcover dataset. Code to sample these peaks is given below: 
+* Topographic Prominence data can be easily downloaded from the given link in .csv format. This file contains the data of the whole world. We have sampled only the peaks which lies in our elevation and landcover dataset. Code to sample these peaks is given below: 
 
 ```
 import pandas as pd
