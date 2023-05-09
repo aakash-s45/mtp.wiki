@@ -8,7 +8,7 @@ Finding an optimal hikeable path from source to destination in a topographic map
 * [Multiplatform App - Flutter Code](https://github.com/aakash-s45/mtp-flutter-app)
 * [Web-App - Hosted on Github Pages](https://github.com/aakash-s45/mtp-web-app)
 
-##
+
 ### Different type of data and their sources
 * [ESA WorldCover 10m v100 (.tif)](https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v100)
 * [NASA SRTM Digital Elevation 30m (.tif)](https://developers.google.com/earth-engine/datasets/catalog/USGS_SRTMGL1_003)
