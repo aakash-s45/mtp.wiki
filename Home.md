@@ -92,7 +92,7 @@ Export.image.toDrive({
 import pandas as pd
 from shapely.geometry import box, Point
 
-# bounding box
+# bounding box (left, bottom, top, right)
 bbox = [74.91762312044898, 30.230440353741923, 80.08203768885211, 33.53264733816528]
 input_file = "PATH_TO_CSV_FILE"
 output_file = "PATH_TO_OUTPUT_CSV_FILE"
