@@ -22,22 +22,25 @@ Welcome to the MTP wiki!
 
 
 ```
-// To download elevation data 
-var dataset = ee.Image('USGS/SRTMGL1_003');
-var elevation = dataset.select('elevation');
 
+// To download landcover data, change the dataset
+var dataset = ee.Image('USGS/SRTMGL1_003');
+
+// Visualise the elevation data using Google Earth Engine
+var elevation = dataset.select('elevation');
 var slope = ee.Terrain.slope(elevation);
 Map.setCenter(79.36002854900923,30.392200245005014, 6);
 Map.addLayer(slope, {min: 0, max: 60}, 'slope');
 
 // bounding box to download data
-var bbox = ee.Geometry.BBox(69.33658656724417,36.964887510231584,85.06900844224417,9.857469011202983);
+var bbox = ee.Geometry.BBox(74.91762312044898, 30.230440353741923, 80.08203768885211, 33.53264733816528);
 print(bbox, 'bbox'); 
 Map.addLayer(bbox, {color: 'green'})
 
+// Export data to google drive
 Export.image.toDrive({
   image: dataset,
-  description: 'india',
+  description: 'bbox_elevation_data',
   region: bbox,
   fileFormat: 'GeoTIFF',
   formatOptions: {
@@ -46,6 +49,7 @@ Export.image.toDrive({
   maxPixels: 1e12
 });
 ```
+> Note: If it asks for scale, use 30 m/px
 
 ### How to deploy Flask API & fetch data?
 ### How to build flutter app?
