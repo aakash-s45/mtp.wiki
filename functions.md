@@ -1,4 +1,4 @@
-The two major functions available are [_astarSearch()_](https://github.com/aakash-s45/mtp/blob/532e6d9eabe1381bb602fc9d8011e5228d5ecfd7/astar.py#L31) and [_dijkstraToRoad()_](https://github.com/aakash-s45/mtp/blob/532e6d9eabe1381bb602fc9d8011e5228d5ecfd7/dijkstra.py#LL97C5-L97C21). 
+The two major functions available are [_astarSearch()_](https://github.com/aakash-s45/mtp/blob/main/astar.py#L31) and [_dijkstraToRoad()_](https://github.com/aakash-s45/mtp/blob/main/dijkstra.py#LL97C5-L97C21). 
 
 The theoretical explanation behind these functions can be found in the [report](https://www.overleaf.com/project/6459ff3cd80a7957dcef6441).
 
