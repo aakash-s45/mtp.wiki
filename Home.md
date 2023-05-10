@@ -42,3 +42,4 @@ Follow the instructions given on [this](https://github.com/aakash-s45/mtp/wiki/D
 > Note: Before running the app, make sure API is running to serve the data to the app.
 
 ### How to use web-app
+* Go to [mtp-web-app](https://aakash-s45.github.io/mtp-web-app/)
