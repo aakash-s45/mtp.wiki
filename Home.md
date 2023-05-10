@@ -3,6 +3,7 @@ The wiki explains how to test and use the algorithm!
 ## About the Project
 Finding an optimal hikeable path from source to destination in a topographic map. One may characterise a hikeable route in many ways, e.g. by upper-bounding the gradient at every point along the route while minimising the length of the route. Preference can be given to roads while avoiding water bodies.
 
+
 ### Repositories
 * [MTP Pathfinding Algorithm](https://github.com/aakash-s45/mtp)
 * [Multiplatform App - Flutter Code](https://github.com/aakash-s45/mtp-flutter-app)
@@ -17,6 +18,9 @@ Finding an optimal hikeable path from source to destination in a topographic map
 * [Topographic Prominence (.csv)](https://www.andrewkirmse.com/prominence)
 
 
+## Area of interest
+
+<img width="800" alt="Area of interest" src="https://github.com/aakash-s45/mtp/assets/75980718/53533775-0484-41a7-b132-0382a3ccd978">
 
 ### How to download data?
 
