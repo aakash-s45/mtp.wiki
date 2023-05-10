@@ -1,4 +1,4 @@
-The two major functions available are [_astarSearch()_](https://github.com/aakash-s45/mtp/blob/main/astar.py#L31) and [_dijkstraToRoad()_](https://github.com/aakash-s45/mtp/blob/main/dijkstra.py#LL97C5-L97C21). 
+The two major functions available are [_astarSearch()_](https://github.com/aakash-s45/mtp/blob/main/astar.py#L31) and [_dijkstraTillRoad()_](https://github.com/aakash-s45/mtp/blob/main/dijkstra.py#LL97C5-L97C21). 
 
 The theoretical explanation behind these functions can be found in the [report](https://www.overleaf.com/project/6459ff3cd80a7957dcef6441).
 
@@ -8,7 +8,7 @@ The theoretical explanation behind these functions can be found in the [report](
 
 This function takes both source coordinates and destination coordinates, and applies the A* search algorithm to return two outputs: distFromSrc and parentMat.
 
-### dijkstraToRoad()
+### dijkstraTillRoad()
 `dijkstraTillRoad(elevation_map, landcover_map, src_latIdx, src_lonIdx, alpha=0, h_weight=0, res=30.0, slope = 30)`
 
 This function takes only the source coordinates, and then applies the dijkstra search algorithm till it finds a Road. 
