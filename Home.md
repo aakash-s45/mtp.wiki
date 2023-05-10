@@ -18,7 +18,7 @@ Finding an optimal hikeable path from source to destination in a topographic map
 * [Topographic Prominence (.csv)](https://www.andrewkirmse.com/prominence)
 
 
-## Area of interest
+### Area of interest
 
 <img width="800" alt="Area of interest" src="https://github.com/aakash-s45/mtp/assets/75980718/53533775-0484-41a7-b132-0382a3ccd978">
 
