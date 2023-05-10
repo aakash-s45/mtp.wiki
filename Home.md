@@ -23,7 +23,7 @@ Finding an optimal hikeable path from source to destination in a topographic map
 For the detailed instructions to download the datasets and then convert them to desired format, Checkout [this](https://github.com/aakash-s45/mtp/wiki/data) page
 
 ### Testing the functions:
-There is a jupyter notebook available [here](https://github.com/aakash-s45/mtp/blob/a6b4a7b4b4e18fd98f06718641fd3d160ca7bcbf/main_notebook.ipynb) which can be used for testing without the involvement of any app. It contains the two main functions that are used in the app, with examples. More on these functions can be found in [this](https://github.com/aakash-s45/mtp/wiki/functions) page.
+There is a jupyter notebook available [here](https://github.com/aakash-s45/mtp/blob/main/main_notebook.ipynb) which can be used for testing without the involvement of any app. It contains the two main functions that are used in the app, with examples. More on these functions can be found in [this](https://github.com/aakash-s45/mtp/wiki/functions) page.
  
 
 ### How to deploy Flask API & fetch data?
