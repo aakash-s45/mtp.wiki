@@ -13,7 +13,7 @@ This function takes both source coordinates and destination coordinates, and app
 
 This function takes only the source coordinates, and then applies the dijkstra search algorithm till it finds a Road. 
 
-It returns t three outputs outputs: distFromSrc and parentMat, and the (dest_latIdx, dest_lonIdx).
+It returns three outputs: distFromSrc and parentMat, and the (dest_latIdx, dest_lonIdx).
 
 
  
