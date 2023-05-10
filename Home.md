@@ -27,8 +27,18 @@ There is a jupyter notebook available [here](https://github.com/aakash-s45/mtp/b
  
 
 ### How to deploy Flask API & fetch data?
-Follow the instructions given on [this]() page.
+Follow the instructions given on [this](https://github.com/aakash-s45/mtp/wiki/Deploy-Flask-API) page.
 
 
 ### How to build flutter app?
+
+- To build the flutter, you should have Flutter SDK installed. To install Flutter SDK, checkout Flutter documentation [here](https://docs.flutter.dev/get-started/install).
+- After installation of SDK, clone [mtp-flutter-app](https://github.com/aakash-s45/mtp-flutter-app.git) repository.
+- Go to project directory `mtp-flutter-app`.
+- In the terminal, run `flutter build apk --release` to build the android app.
+- You can find your output apk inside the `build` folder.
+- If you want to run app in debug mode, run `flutter run`
+
+> Note: Before running the app, make sure API is running to serve the data to the app.
+
 ### How to use web-app
