@@ -42,4 +42,27 @@ Follow the instructions given on [this](https://github.com/aakash-s45/mtp/wiki/D
 > Note: Before running the app, make sure API is running to serve the data to the app.
 
 ### How to use web-app
-* Go to [mtp-web-app](https://aakash-s45.github.io/mtp-web-app/)
+1. Go to [mtp-web-app](https://aakash-s45.github.io/mtp-web-app/)
+2. Select Start Point
+<img width="950" alt="1" src="https://github.com/aakash-s45/mtp/assets/75980718/a4361649-2072-4f7e-b1bc-2b6f9a5fe7e7">
+
+3. Select End Point
+<img width="950" alt="2" src="https://github.com/aakash-s45/mtp/assets/75980718/7ec6f4ec-8eee-4f3f-b46b-679265191b87">
+
+4. Click on Run Button to get Path
+<img width="950" alt="3" src="https://github.com/aakash-s45/mtp/assets/75980718/175dabe0-6b86-45ef-98b2-b0d02b57ac76">
+
+5. Delete points and path and select start point again
+<img width="950" alt="4" src="https://github.com/aakash-s45/mtp/assets/75980718/02965a60-88b2-4fdc-abc9-fab1f8601a7f">
+
+6. Click on Path to nearest road button
+<img width="950" alt="5" src="https://github.com/aakash-s45/mtp/assets/75980718/83bc6764-672b-490b-9fe3-700d107fbf14">
+<img width="950" alt="6" src="https://github.com/aakash-s45/mtp/assets/75980718/22e63bcd-5cfb-4292-bd19-839bccd2e6d2">
+
+7. Click on a peak as shown below
+<img width="950" alt="7" src="https://github.com/aakash-s45/mtp/assets/75980718/36f23b79-e4d1-4b60-9627-aa60ef6a82be">
+
+8. Click on `Show path` to get path to nearest road 
+<img width="950" alt="8" src="https://github.com/aakash-s45/mtp/assets/75980718/867a9b5a-5c37-4f4e-9eb3-108615bb97d6">
+<img width="950" alt="9" src="https://github.com/aakash-s45/mtp/assets/75980718/a0ca3c85-e59a-439d-84b4-9d9648d625a5">
+
