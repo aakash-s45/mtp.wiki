@@ -16,6 +16,7 @@ Finding an optimal hikeable path from source to destination in a topographic map
 * OpenStreetMap Data [geofabrik (.pbf)](https://download.geofabrik.de/asia/india/northern-zone.html), [bbbike (.pbf)](https://extract.bbbike.org)
 * [WWF HydroSHEDS Free Flowing Rivers Network v1 (.tif)](https://developers.google.com/earth-engine/datasets/catalog/WWF_HydroSHEDS_v1_FreeFlowingRivers)
 * [Topographic Prominence (.csv)](https://www.andrewkirmse.com/prominence)
+* [Map Tiles](https://opentopomap.org)
 
 
 ### Area of interest
