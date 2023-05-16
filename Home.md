@@ -8,6 +8,7 @@ Finding an optimal hikeable path from source to destination in a topographic map
 * [MTP Pathfinding Algorithm](https://github.com/aakash-s45/mtp)
 * [Multiplatform App - Flutter Code](https://github.com/aakash-s45/mtp-flutter-app)
 * [Web-App - Hosted on Github Pages](https://github.com/aakash-s45/mtp-web-app)
+* [Link to web-app](https://aakash-s45.github.io/mtp-web-app/)
 
 
 ### Different type of data and their sources
